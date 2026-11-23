@@ -1,4 +1,4 @@
-# PCBTool.Net — The Ultimate PCB Design Tools Directory (405 Tools & Counting)
+# PCBTool.Net — The Ultimate PCB Design Tools Directory (406 Tools & Counting)
 
 > From schematic capture to PCB simulation, from AI-powered EDA to online Gerber viewers, from component libraries to hardware communities — one site to find the right tool for every stage of hardware design.
 
@@ -14,7 +14,7 @@ Or maybe you want to try one of the new AI-powered PCB design tools, but you hav
 
 **PCBTool.Net has a simple mission: spend less time finding tools, more time using them.**
 
-Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 405 PCB design tools, with detailed information on each one.
+Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 406 PCB design tools, with detailed information on each one.
 
 ---
 
@@ -24,14 +24,14 @@ Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bili
 |-----------|------|-------|-------|
 | Initial Launch | 2026-04 | ~90 | Core EDA tools |
 | Major Expansion | 2026-04-07 | 220+ | Added Chinese domestic EDA ecosystem |
-| Ongoing Growth | 2026-04 ~ now | 405+ | AI for EDA, simulation, communities, etc. |
-| **Latest** | **2026-11-20** | **405 tools** | **12 categories, 830 generated pages** |
+| Ongoing Growth | 2026-04 ~ now | 406+ | AI for EDA, simulation, communities, etc. |
+| **Latest** | **2026-11-23** | **406 tools** | **12 categories, 832 generated pages** |
 
 **Tech stack:** Node.js + Markdown → static HTML. No frameworks, no databases, no JavaScript rendering. Every page is pre-rendered at build time for maximum performance and SEO.
 
 ---
 
-## 405 Tools × 12 Categories
+## 406 Tools × 12 Categories
 
 ### 🧠 AI for EDA (54 Tools) — Fastest Growing Category
 
@@ -125,7 +125,7 @@ Browser-based EDA tools — no installation required.
 
 ---
 
-### 👁️ Online Viewer (21 Tools)
+### 👁️ Online Viewer (22 Tools)
 
 View and compare PCB/Gerber files directly in your browser — no software installs.
 
@@ -148,6 +148,7 @@ View and compare PCB/Gerber files directly in your browser — no software insta
 | **Online GenCAD Viewer** | online-gencad-viewer | Free online GenCAD (.cad) file viewer | https://pcbtool.net/sites/online-gencad-viewer |
 | **Online Gerber Viewer** | online-gerber-viewer | Lightweight online Gerber viewer built on tracespace | https://pcbtool.net/sites/online-gerber-viewer |
 | **Online Gerber Viewer** | onlinegerberviewer | Free online Gerber file viewer | https://pcbtool.net/sites/onlinegerberviewer |
+| **PCBView.io** | pcbview | Opens any PCB design in the browser with nothing uploaded | https://pcbtool.net/sites/pcbview |
 | **Tracespace View** | tracespace-view | Open-source online Gerber rendering and viewing tool | https://pcbtool.net/sites/tracespace-view |
 | **Ucamco Gerber Viewer** | uc-amco-gerber-viewer | Official online viewer by the creators of the Gerber format | https://pcbtool.net/sites/uc-amco-gerber-viewer |
 | **Wasm Gerber Viewer** | wasm-gerber-viewer | High-performance online Gerber viewer using WASM + WebGL2 | https://pcbtool.net/sites/wasm-gerber-viewer |
@@ -586,7 +587,7 @@ Every tool page, category page, and static page has both English and Chinese ver
 Language preference is saved in localStorage for return visits.
 
 ### 📄 Tool Detail Pages
-Each of the 405 tools has its own detail page with:
+Each of the 406 tools has its own detail page with:
 
 ```
 Home > Category > Tool Name (breadcrumb)
@@ -625,13 +626,22 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 
 ---
 
-## Recent Additions (Last Batch: 2026-11-20)
+## Recent Additions (Last Batch: 2026-11-23)
 
-1 tool added in the most recent update — in the Online Schematic Simulation category:
+1 tool added in the most recent update — in the Online Viewer category:
+
+| Tool | Category | One-Liner |
+|------|----------|-----------|
+| **PCBView.io** | Online Viewer | Opens any PCB design in the browser with nothing uploaded |
+
+<details>
+<summary>Previous batch (2026-11-20) — 1 tool</summary>
 
 | Tool | Category | One-Liner |
 |------|----------|-----------|
 | **Analog Analyzer** | Online Schematic Simulation | Offline schematic editor with symbolic small-signal analysis — exact H(s), zeros and poles |
+
+</details>
 
 <details>
 <summary>Previous batch (2026-11-14) — 15 tools, all in AI for EDA</summary>
