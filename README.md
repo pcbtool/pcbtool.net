@@ -1,4 +1,4 @@
-# PCBTool.Net — The Ultimate PCB Design Tools Directory (406 Tools & Counting)
+# PCBTool.Net — The Ultimate PCB Design Tools Directory (408 Tools & Counting)
 
 > From schematic capture to PCB simulation, from AI-powered EDA to online Gerber viewers, from component libraries to hardware communities — one site to find the right tool for every stage of hardware design.
 
@@ -14,7 +14,7 @@ Or maybe you want to try one of the new AI-powered PCB design tools, but you hav
 
 **PCBTool.Net has a simple mission: spend less time finding tools, more time using them.**
 
-Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 406 PCB design tools, with detailed information on each one.
+Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 408 PCB design tools, with detailed information on each one.
 
 ---
 
@@ -24,16 +24,16 @@ Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bili
 |-----------|------|-------|-------|
 | Initial Launch | 2026-04 | ~90 | Core EDA tools |
 | Major Expansion | 2026-04-07 | 220+ | Added Chinese domestic EDA ecosystem |
-| Ongoing Growth | 2026-04 ~ now | 406+ | AI for EDA, simulation, communities, etc. |
-| **Latest** | **2026-11-23** | **406 tools** | **12 categories, 832 generated pages** |
+| Ongoing Growth | 2026-04 ~ now | 408+ | AI for EDA, simulation, communities, etc. |
+| **Latest** | **2026-11-23** | **408 tools** | **12 categories, 836 generated pages** |
 
 **Tech stack:** Node.js + Markdown → static HTML. No frameworks, no databases, no JavaScript rendering. Every page is pre-rendered at build time for maximum performance and SEO.
 
 ---
 
-## 406 Tools × 12 Categories
+## 408 Tools × 12 Categories
 
-### 🧠 AI for EDA (54 Tools) — Fastest Growing Category
+### 🧠 AI for EDA (56 Tools) — Fastest Growing Category
 
 The hottest space in EDA right now. AI tools that generate schematics, place components, review designs, and even write firmware from natural language descriptions.
 
@@ -92,10 +92,12 @@ The hottest space in EDA right now. AI tools that generate schematics, place com
 | **Phasor** | phasoreda | AI-native design suite — the agent places parts and routes nets on a live editable schematic | https://pcbtool.net/sites/phasoreda |
 | **Resin EDA** | resineda | AI embedded in the PCB workflow — one-line circuit to schematic, routing, ERC/DRC and production package | https://pcbtool.net/sites/resineda |
 | **SchAI** | schai | AI agent for board-level schematic and IC design, with DC/AC/transient simulation | https://pcbtool.net/sites/schai |
+| **SchemixEDA** | schemixeda | Browser schematic editor with AI datasheet-to-symbol import and a workspace assistant | https://pcbtool.net/sites/schemixeda |
+| **Tomachie** | tomachie | AI-assisted PCB schematic analysis with DFT, power integrity and design quality scoring | https://pcbtool.net/sites/tomachie |
 | **Xinhui (芯绘)** | xh-navexor | AI circuit design spanning requirements, component selection, schematic, layout and DRC | https://pcbtool.net/sites/xh-navexor |
 
 
-> 🤖 If you want to understand the AI for EDA landscape in 2026, these 54 tools cover virtually every player.
+> 🤖 If you want to understand the AI for EDA landscape in 2026, these 56 tools cover virtually every player.
 
 ---
 
@@ -587,7 +589,7 @@ Every tool page, category page, and static page has both English and Chinese ver
 Language preference is saved in localStorage for return visits.
 
 ### 📄 Tool Detail Pages
-Each of the 406 tools has its own detail page with:
+Each of the 408 tools has its own detail page with:
 
 ```
 Home > Category > Tool Name (breadcrumb)
@@ -628,10 +630,12 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 
 ## Recent Additions (Last Batch: 2026-11-23)
 
-1 tool added in the most recent update — in the Online Viewer category:
+3 tools added in the most recent update — two in AI for EDA and one in Online Viewer:
 
 | Tool | Category | One-Liner |
 |------|----------|-----------|
+| **SchemixEDA** | AI for EDA | Browser schematic editor with AI datasheet-to-symbol import and a workspace assistant |
+| **Tomachie** | AI for EDA | AI schematic analysis with generative DFT, power integrity and quality scoring |
 | **PCBView.io** | Online Viewer | Opens any PCB design in the browser with nothing uploaded |
 
 <details>
@@ -676,7 +680,7 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 | 🚀 **Hardware Startups** | Build toolchains, evaluate AI productivity gains | AI for EDA / Online Tools / Layout & Routing |
 | 🎓 **Students** | Find free/open-source learning tools | Schematic & PCB / Simulation / Calculators |
 | 🔧 **Makers & Hobbyists** | Rapid prototyping tools | AI for EDA / Online Schematic & PCB / Community |
-| 🤖 **AI Practitioners** | Understand the AI for EDA landscape | AI for EDA (all 54 tools) |
+| 🤖 **AI Practitioners** | Understand the AI for EDA landscape | AI for EDA (all 56 tools) |
 | 🌐 **Tech Media & Bloggers** | Industry research, reference material | All 12 categories |
 
 ---
