@@ -219,10 +219,8 @@ The foundation of the directory — every EDA tool you've heard of and many you 
 
 **Classic / Retro (Still Worth Knowing):**
 
-Classic / Retro (Still Worth Knowing):
-
 | Tool | Slug | One-Liner | URL |
-|------|------|-----------|
+|------|------|-----------|------|
 | **Protel 99SE** | protel-99se | The classic Windows schematic and PCB tool that defined an era| https://pcbtool.net/sites/protel-99se |
 | **P-CAD** | p-cad | Early PCB CAD from the Protel lineage (legacy)| https://pcbtool.net/sites/p-cad |
 | **PowerPCB** | powerpcb | High-end PCB layout from the Protel family (legacy)| https://pcbtool.net/sites/powerpcb |
