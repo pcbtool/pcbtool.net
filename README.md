@@ -1,4 +1,4 @@
-# PCBTool.Net — The Ultimate PCB Design Tools Directory (410 Tools & Counting)
+# PCBTool.Net — The Ultimate PCB Design Tools Directory (411 Tools & Counting)
 
 > From schematic capture to PCB simulation, from AI-powered EDA to online Gerber viewers, from component libraries to hardware communities — one site to find the right tool for every stage of hardware design.
 
@@ -14,7 +14,7 @@ Or maybe you want to try one of the new AI-powered PCB design tools, but you hav
 
 **PCBTool.Net has a simple mission: spend less time finding tools, more time using them.**
 
-Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 410 PCB design tools, with detailed information on each one.
+Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 411 PCB design tools, with detailed information on each one.
 
 ---
 
@@ -24,14 +24,14 @@ Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bili
 |-----------|------|-------|-------|
 | Initial Launch | 2026-04 | ~90 | Core EDA tools |
 | Major Expansion | 2026-04-07 | 220+ | Added Chinese domestic EDA ecosystem |
-| Ongoing Growth | 2026-04 ~ now | 410+ | AI for EDA, simulation, communities, etc. |
-| **Latest** | **2026-12-05** | **410 tools** | **12 categories, 840 generated pages** |
+| Ongoing Growth | 2026-04 ~ now | 411+ | AI for EDA, simulation, communities, etc. |
+| **Latest** | **2026-12-18** | **411 tools** | **12 categories, 842 generated pages** |
 
 **Tech stack:** Node.js + Markdown → static HTML. No frameworks, no databases, no JavaScript rendering. Every page is pre-rendered at build time for maximum performance and SEO.
 
 ---
 
-## 410 Tools × 12 Categories
+## 411 Tools × 12 Categories
 
 ### 🧠 AI for EDA (58 Tools) — Fastest Growing Category
 
@@ -333,7 +333,7 @@ Browser-based circuit simulators — run SPICE and digital simulations without i
 
 ---
 
-### ⚡ Schematic Simulation (43 Tools)
+### ⚡ Schematic Simulation (44 Tools)
 
 Desktop SPICE simulators and circuit analysis tools for professional use.
 
@@ -342,6 +342,7 @@ Desktop SPICE simulators and circuit analysis tools for professional use.
 | **LTspice** | ltspice | The de facto standard for power supply simulation (Analog Devices) | https://pcbtool.net/sites/ltspice |
 | **PSpice** | pspice | Industry-standard SPICE simulator (Cadence) | https://pcbtool.net/sites/pspice |
 | **MultiSim** | multisim | NI's circuit simulation, widely used in education | https://pcbtool.net/sites/multisim |
+| **BetterSPICE** | betterspice | Free open-source SPICE simulator that runs while you draw and matches ngspice signal by signal | https://pcbtool.net/sites/betterspice |
 | **Micro-Cap** | micro-cap | Veteran SPICE simulator (discontinued but still excellent) | https://pcbtool.net/sites/micro-cap |
 | **QUCS** | qucs | Open-source circuit simulator with RF capabilities | https://pcbtool.net/sites/qucs |
 | **QUCS-S** | qucsstudio | QUCS with SPICE backend | https://pcbtool.net/sites/qucsstudio |
@@ -583,7 +584,7 @@ Every tool page, category page, and static page has both English and Chinese ver
 Language preference is saved in localStorage for return visits.
 
 ### 📄 Tool Detail Pages
-Each of the 410 tools has its own detail page with:
+Each of the 411 tools has its own detail page with:
 
 ```
 Home > Category > Tool Name (breadcrumb)
@@ -622,14 +623,23 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 
 ---
 
-## Recent Additions (Last Batch: 2026-12-05)
+## Recent Additions (Last Batch: 2026-12-18)
 
-2 tools added in the most recent update — both in AI for EDA:
+1 tool added in the most recent update — in the Schematic Simulation category:
+
+| Tool | Category | One-Liner |
+|------|----------|-----------|
+| **BetterSPICE** | Schematic Simulation | Free open-source SPICE simulator that runs while you draw and matches ngspice signal by signal |
+
+<details>
+<summary>Previous batch (2026-12-05) — 2 tools, all in AI for EDA</summary>
 
 | Tool | Category | One-Liner |
 |------|----------|-----------|
 | **gopcb.ai** | AI for EDA | Describe a device in plain language and get fab files, a STEP model and a KiCad project |
 | **OpenPCB** | AI for EDA | Free open-source desktop EDA — schematic, live DRC, 3D and fab export, local-first |
+
+</details>
 
 <details>
 <summary>Previous batch (2026-11-23) — 3 tools</summary>
