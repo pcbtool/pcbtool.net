@@ -1,4 +1,4 @@
-# PCBTool.Net — The Ultimate PCB Design Tools Directory (428 Tools & Counting)
+# PCBTool.Net — The Ultimate PCB Design Tools Directory (429 Tools & Counting)
 
 > From schematic capture to PCB simulation, from AI-powered EDA to online Gerber viewers, from component libraries to hardware communities — one site to find the right tool for every stage of hardware design.
 
@@ -14,7 +14,7 @@ Or maybe you want to try one of the new AI-powered PCB design tools, but you hav
 
 **PCBTool.Net has a simple mission: spend less time finding tools, more time using them.**
 
-Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 428 PCB design tools, with detailed information on each one.
+Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 429 PCB design tools, with detailed information on each one.
 
 ---
 
@@ -24,16 +24,16 @@ Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bili
 |-----------|------|-------|-------|
 | Initial Launch | 2026-04 | ~90 | Core EDA tools |
 | Major Expansion | 2026-04-07 | 220+ | Added Chinese domestic EDA ecosystem |
-| Ongoing Growth | 2026-04 ~ now | 428+ | AI for EDA, simulation, communities, etc. |
-| **Latest** | **2026-12-20** | **428 tools** | **12 categories, 876 generated pages** |
+| Ongoing Growth | 2026-04 ~ now | 429+ | AI for EDA, simulation, communities, etc. |
+| **Latest** | **2026-12-20** | **429 tools** | **12 categories, 878 generated pages** |
 
 **Tech stack:** Node.js + Markdown → static HTML. No frameworks, no databases, no JavaScript rendering. Every page is pre-rendered at build time for maximum performance and SEO.
 
 ---
 
-## 428 Tools × 12 Categories
+## 429 Tools × 12 Categories
 
-### 🧠 AI for EDA (62 Tools) — Fastest Growing Category
+### 🧠 AI for EDA (63 Tools) — Fastest Growing Category
 
 The hottest space in EDA right now. AI tools that generate schematics, place components, review designs, and even write firmware from natural language descriptions.
 
@@ -101,8 +101,9 @@ The hottest space in EDA right now. AI tools that generate schematics, place com
 | **Knit** | knit | AI PCB design agent for Altium Designer and Allegro — places and routes from the schematic | https://pcbtool.net/sites/knit |
 | **Koppar** | koppar | AI PCB design platform — schematic to routed, DRC-verified board with live-priced BOM | https://pcbtool.net/sites/koppar |
 | **AIR-eda** | air-eda | Rust AI-native local EDA — schematic, PCB, SPICE, thermal and 3D EM solvers, MCP | https://pcbtool.net/sites/air-eda |
+| **EdaDesk** | edadesk | AI circuit design workbench for JLCPCB EDA projects, based on EasyEDA-agent | https://pcbtool.net/sites/edadesk |
 
-> 🤖 If you want to understand the AI for EDA landscape in 2026, these 62 tools cover virtually every player.
+> 🤖 If you want to understand the AI for EDA landscape in 2026, these 63 tools cover virtually every player.
 
 ---
 
@@ -601,7 +602,7 @@ Every tool page, category page, and static page has both English and Chinese ver
 Language preference is saved in localStorage for return visits.
 
 ### 📄 Tool Detail Pages
-Each of the 428 tools has its own detail page with:
+Each of the 429 tools has its own detail page with:
 
 ```
 Home > Category > Tool Name (breadcrumb)
@@ -642,7 +643,7 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 
 ## Recent Additions (Last Batch: 2026-12-20)
 
-17 tools added in the most recent update — four in AI for EDA, nine in Schematic & PCB, three in Online Schematic & PCB and one in Calculators:
+18 tools added in the most recent update — five in AI for EDA, nine in Schematic & PCB, three in Online Schematic & PCB and one in Calculators:
 
 | Tool | Category | One-Liner |
 |------|----------|-----------|
@@ -663,6 +664,7 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 | **Magdir** | Calculators | Free magnetic component calculators and a 163,000-model inductor datasheet directory |
 | **AIR-eda** | AI for EDA | Rust AI-native local EDA — schematic, PCB, SPICE, thermal and 3D EM solvers, MCP |
 | **Waffle EDA** | Schematic & PCB | Light open-source schematic and PCB editor with Altium-style workflows and MCP |
+| **EdaDesk** | AI for EDA | AI circuit design workbench for JLCPCB EDA projects, based on EasyEDA-agent |
 
 <details>
 <summary>Previous batch (2026-12-18) — 1 tool</summary>
@@ -736,7 +738,7 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 | 🚀 **Hardware Startups** | Build toolchains, evaluate AI productivity gains | AI for EDA / Online Tools / Layout & Routing |
 | 🎓 **Students** | Find free/open-source learning tools | Schematic & PCB / Simulation / Calculators |
 | 🔧 **Makers & Hobbyists** | Rapid prototyping tools | AI for EDA / Online Schematic & PCB / Community |
-| 🤖 **AI Practitioners** | Understand the AI for EDA landscape | AI for EDA (all 62 tools) |
+| 🤖 **AI Practitioners** | Understand the AI for EDA landscape | AI for EDA (all 63 tools) |
 | 🌐 **Tech Media & Bloggers** | Industry research, reference material | All 12 categories |
 
 ---
