@@ -1,4 +1,4 @@
-# PCBTool.Net — The Ultimate PCB Design Tools Directory (411 Tools & Counting)
+# PCBTool.Net — The Ultimate PCB Design Tools Directory (423 Tools & Counting)
 
 > From schematic capture to PCB simulation, from AI-powered EDA to online Gerber viewers, from component libraries to hardware communities — one site to find the right tool for every stage of hardware design.
 
@@ -14,7 +14,7 @@ Or maybe you want to try one of the new AI-powered PCB design tools, but you hav
 
 **PCBTool.Net has a simple mission: spend less time finding tools, more time using them.**
 
-Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 411 PCB design tools, with detailed information on each one.
+Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bilingual directory of 423 PCB design tools, with detailed information on each one.
 
 ---
 
@@ -24,16 +24,16 @@ Think of it as the "Yellow Pages for EDA tools" — a curated, categorized, bili
 |-----------|------|-------|-------|
 | Initial Launch | 2026-04 | ~90 | Core EDA tools |
 | Major Expansion | 2026-04-07 | 220+ | Added Chinese domestic EDA ecosystem |
-| Ongoing Growth | 2026-04 ~ now | 411+ | AI for EDA, simulation, communities, etc. |
-| **Latest** | **2026-12-18** | **411 tools** | **12 categories, 842 generated pages** |
+| Ongoing Growth | 2026-04 ~ now | 423+ | AI for EDA, simulation, communities, etc. |
+| **Latest** | **2026-12-20** | **423 tools** | **12 categories, 866 generated pages** |
 
 **Tech stack:** Node.js + Markdown → static HTML. No frameworks, no databases, no JavaScript rendering. Every page is pre-rendered at build time for maximum performance and SEO.
 
 ---
 
-## 411 Tools × 12 Categories
+## 423 Tools × 12 Categories
 
-### 🧠 AI for EDA (58 Tools) — Fastest Growing Category
+### 🧠 AI for EDA (59 Tools) — Fastest Growing Category
 
 The hottest space in EDA right now. AI tools that generate schematics, place components, review designs, and even write firmware from natural language descriptions.
 
@@ -97,12 +97,13 @@ The hottest space in EDA right now. AI tools that generate schematics, place com
 | **SchemixEDA** | schemixeda | Browser schematic editor with AI datasheet-to-symbol import and a workspace assistant | https://pcbtool.net/sites/schemixeda |
 | **Tomachie** | tomachie | AI-assisted PCB schematic analysis with DFT, power integrity and design quality scoring | https://pcbtool.net/sites/tomachie |
 | **Xinhui (芯绘)** | xh-navexor | AI circuit design spanning requirements, component selection, schematic, layout and DRC | https://pcbtool.net/sites/xh-navexor |
+| **Jully** | jully | Browser AI hardware workspace — from a plain-language brief to schematic, PCB and fab files | https://pcbtool.net/sites/jully |
 
-> 🤖 If you want to understand the AI for EDA landscape in 2026, these 58 tools cover virtually every player.
+> 🤖 If you want to understand the AI for EDA landscape in 2026, these 59 tools cover virtually every player.
 
 ---
 
-### 🌐 Online Schematic & PCB (16 Tools)
+### 🌐 Online Schematic & PCB (19 Tools)
 
 Browser-based EDA tools — no installation required.
 
@@ -124,6 +125,9 @@ Browser-based EDA tools — no installation required.
 | **SVG-PCB** | svg-pcb | Design PCBs using vector graphics tools (Illustrator/Inkscape) | https://pcbtool.net/sites/svg-pcb |
 | **Jiepei EDA** | jp-eda | Cloud-based EDA from Jiepei manufacturing | https://pcbtool.net/sites/jp-eda |
 | **PLCEDA** | plceda | Browser-based PCB design platform from the PLCEDA family | https://pcbtool.net/sites/plceda |
+| **CircuitPilot** | circuitpilot | AI-assisted schematic and PCB editor with simulation, power, cost and chip design tools | https://pcbtool.net/sites/circuitpilot |
+| **designElectronics** | designelectronics | Open-source breadboard, schematic and PCB designer with live simulation on desktop and phone | https://pcbtool.net/sites/designelectronics |
+| **ZeroPCB Studio** | zeropcb-studio | Browser tool that turns a circuit into a routed perfboard soldering plan | https://pcbtool.net/sites/zeropcb-studio |
 
 ---
 
@@ -158,7 +162,7 @@ View and compare PCB/Gerber files directly in your browser — no software insta
 
 ---
 
-### 📋 Schematic & PCB (119 Tools) — Largest Category
+### 📋 Schematic & PCB (127 Tools) — Largest Category
 
 The foundation of the directory — every EDA tool you've heard of and many you haven't. Split into international, Chinese domestic, and classic/retro tools.
 
@@ -190,6 +194,13 @@ The foundation of the directory — every EDA tool you've heard of and many you 
 | **gEDA** | geda | Linux-based open-source EDA suite | https://pcbtool.net/sites/geda |
 | **Fritzing** | fritzing | Beginner-friendly PCB design for makers | https://pcbtool.net/sites/fritzing |
 | **ExpressPCB** | expresspcb | Simple Windows PCB design tool | https://pcbtool.net/sites/expresspcb |
+| **Circuit Pro** | circuitpro | Mac-native PCB design tool with schematic, layout, component builder and code view | https://pcbtool.net/sites/circuitpro |
+| **Kelvin** | kelvin | Rust agent-native PCB design tool that opens and saves KiCad 10 projects | https://pcbtool.net/sites/kelvin |
+| **CopperWeft** | copperweft | Open-source Rust PCB CAD where an AI builds the circuit and a person leads the layout | https://pcbtool.net/sites/copperweft |
+| **Circuito** | circuito | Rust EDA with its own simulation engines, schematic code and KiCad file import/export | https://pcbtool.net/sites/circuito |
+| **PCB Designer** | pcb-designer | Rust schematic and PCB editor with push-and-shove routing and an MCP server | https://pcbtool.net/sites/pcb-designer |
+| **CircuitCraft** | circuitcraft | Rust desktop circuit designer with ngspice simulation and a two-layer PCB workflow | https://pcbtool.net/sites/circuitcraft |
+| **SalixEDA** | salixeda | Cross-platform EDA since 1997 with single-file projects and real-time schematic-PCB sync | https://pcbtool.net/sites/salixeda |
 
 **Chinese Domestic EDA:**
 
@@ -213,6 +224,7 @@ The foundation of the directory — every EDA tool you've heard of and many you 
 | **VEE CAD** | veecad | Chinese EDA tool | https://pcbtool.net/sites/veecad |
 | **Huaqiu EDA Std** | hq-eda | Huaqiu EDA professional tier | https://pcbtool.net/sites/hq-eda |
 | **Razen** | razen | Chinese PCB design tool | https://pcbtool.net/sites/razen |
+| **CircuiLab** | circuilab | Local-first AI PCB design workstation for JLCEDA Pro and KiCad | https://pcbtool.net/sites/circuilab |
 
 **Classic / Retro (Still Worth Knowing):**
 
@@ -584,7 +596,7 @@ Every tool page, category page, and static page has both English and Chinese ver
 Language preference is saved in localStorage for return visits.
 
 ### 📄 Tool Detail Pages
-Each of the 411 tools has its own detail page with:
+Each of the 423 tools has its own detail page with:
 
 ```
 Home > Category > Tool Name (breadcrumb)
@@ -623,13 +635,33 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 
 ---
 
-## Recent Additions (Last Batch: 2026-12-18)
+## Recent Additions (Last Batch: 2026-12-20)
 
-1 tool added in the most recent update — in the Schematic Simulation category:
+12 tools added in the most recent update — one in AI for EDA, eight in Schematic & PCB and three in Online Schematic & PCB:
+
+| Tool | Category | One-Liner |
+|------|----------|-----------|
+| **Jully** | AI for EDA | Browser AI hardware workspace — from a plain-language brief to schematic, PCB and fab files |
+| **Circuit Pro** | Schematic & PCB | Mac-native PCB design tool with schematic, layout, component builder and code view |
+| **Kelvin** | Schematic & PCB | Rust agent-native PCB design tool that opens and saves KiCad 10 projects |
+| **CopperWeft** | Schematic & PCB | Open-source Rust PCB CAD where an AI builds the circuit and a person leads the layout |
+| **Circuito** | Schematic & PCB | Rust EDA with its own simulation engines, schematic code and KiCad file import/export |
+| **PCB Designer** | Schematic & PCB | Rust schematic and PCB editor with push-and-shove routing and an MCP server |
+| **CircuiLab** | Schematic & PCB | Local-first AI PCB design workstation for JLCEDA Pro and KiCad |
+| **CircuitCraft** | Schematic & PCB | Rust desktop circuit designer with ngspice simulation and a two-layer PCB workflow |
+| **CircuitPilot** | Online Schematic & PCB | AI-assisted schematic and PCB editor with simulation, power, cost and chip design tools |
+| **designElectronics** | Online Schematic & PCB | Open-source breadboard, schematic and PCB designer with live simulation on desktop and phone |
+| **SalixEDA** | Schematic & PCB | Cross-platform EDA since 1997 with single-file projects and real-time schematic-PCB sync |
+| **ZeroPCB Studio** | Online Schematic & PCB | Browser tool that turns a circuit into a routed perfboard soldering plan |
+
+<details>
+<summary>Previous batch (2026-12-18) — 1 tool</summary>
 
 | Tool | Category | One-Liner |
 |------|----------|-----------|
 | **BetterSPICE** | Schematic Simulation | Free open-source SPICE simulator that runs while you draw and matches ngspice signal by signal |
+
+</details>
 
 <details>
 <summary>Previous batch (2026-12-05) — 2 tools, all in AI for EDA</summary>
@@ -694,7 +726,7 @@ Built with Node.js + Markdown → 100% static HTML. No databases, no server-side
 | 🚀 **Hardware Startups** | Build toolchains, evaluate AI productivity gains | AI for EDA / Online Tools / Layout & Routing |
 | 🎓 **Students** | Find free/open-source learning tools | Schematic & PCB / Simulation / Calculators |
 | 🔧 **Makers & Hobbyists** | Rapid prototyping tools | AI for EDA / Online Schematic & PCB / Community |
-| 🤖 **AI Practitioners** | Understand the AI for EDA landscape | AI for EDA (all 58 tools) |
+| 🤖 **AI Practitioners** | Understand the AI for EDA landscape | AI for EDA (all 59 tools) |
 | 🌐 **Tech Media & Bloggers** | Industry research, reference material | All 12 categories |
 
 ---
